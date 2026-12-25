@@ -116,7 +116,8 @@ public class ThrownLance extends Entity {
         return position().add(new Vec3(offset()));
     }
 
-    private void moveTo(Vec3 point) {
+    @Override
+    public void moveTo(Vec3 point) {
         entityData.set(POS, point.subtract(position()).toVector3f());
     }
 
